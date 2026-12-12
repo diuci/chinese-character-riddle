@@ -5,7 +5,7 @@
 ## 加一篇谜
 
 1. 确认谜种（`type`）取自合法集：拆字 / 会意 / 谐音 / 增损 / 离合 / 典故 / 象形 / 方位 / 数字 / 当代。
-2. 在对应目录建 `riddles/<谜种>/<谜面>.md`，frontmatter 按 [PLAN.md](../PLAN.md) §2.2 的字段填全。
+2. 在对应目录建 `riddles/<谜种>/<谜面>.md`，frontmatter 按本文件「字段最小集」填全。
 3. 写「解析」段（推演链）与「出处」段（来源代号）。
 4. 在 `docs/scope.md` 的收录清单表里加一行（id / 谜种 / 谜底）。
 5. 跑 `python tools/build.py && python tools/gen-index.py && python tools/validate.py`，全绿再提交。

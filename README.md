@@ -126,7 +126,7 @@ tags: [叠字, 方位]
 见《字謎大全》卷三（S1），CC-Riddle 数据集亦有收录（S3）。
 ```
 
-完整字段说明见 [PLAN.md](PLAN.md) §2.2。
+完整字段说明见 [docs/contributing.md](docs/contributing.md) 的「字段最小集」。
 
 ## 网站
 
