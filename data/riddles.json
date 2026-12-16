@@ -1,19 +1,318 @@
 {
   "version": 1,
-  "count": 98,
+  "count": 300,
   "types": {
-    "会意": 15,
+    "会意": 69,
     "典故": 2,
-    "增损": 45,
+    "增损": 91,
     "当代": 1,
-    "拆字": 14,
-    "数字": 6,
+    "拆字": 110,
+    "数字": 12,
     "方位": 1,
     "离合": 1,
     "谐音": 8,
     "象形": 5
   },
   "riddles": [
+    {
+      "id": "s5-052",
+      "title": "太阳从地平线升起",
+      "answer": "旦",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/太阳从地平线升起.md"
+    },
+    {
+      "id": "s5-061",
+      "title": "三个人聚在一起",
+      "answer": "众",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/三个人聚在一起.md"
+    },
+    {
+      "id": "s5-062",
+      "title": "一棵树旁站着一个人",
+      "answer": "休",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/一棵树旁站着一个人.md"
+    },
+    {
+      "id": "s5-064",
+      "title": "用水浇灭火苗",
+      "answer": "灭",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/用水浇灭火苗.md"
+    },
+    {
+      "id": "s5-073",
+      "title": "口中含着一点甜味",
+      "answer": "甘",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/口中含着一点甜味.md"
+    },
+    {
+      "id": "s5-080",
+      "title": "雨点落在伞面上",
+      "answer": "伞",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/雨点落在伞面上.md"
+    },
+    {
+      "id": "s5-126",
+      "title": "两人一前一后跟着走",
+      "answer": "从",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/两人一前一后跟着走.md"
+    },
+    {
+      "id": "s5-127",
+      "title": "三个人站成一排",
+      "answer": "众",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/三个人站成一排.md"
+    },
+    {
+      "id": "s5-135",
+      "title": "春天太阳暖和",
+      "answer": "春",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/春天太阳暖和.md"
+    },
+    {
+      "id": "s5-137",
+      "title": "秋天禾苗成熟",
+      "answer": "秋",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/秋天禾苗成熟.md"
+    },
+    {
+      "id": "s5-146",
+      "title": "两个人坐在土堆上",
+      "answer": "坐",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/两个人坐在土堆上.md"
+    },
+    {
+      "id": "s5-196",
+      "title": "人在云上走",
+      "answer": "会",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/人在云上走.md"
+    },
+    {
+      "id": "s5-201",
+      "title": "火上烤全羊",
+      "answer": "羔",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/火上烤全羊.md"
+    },
     {
       "id": "xiaochuaner-tui-kai-bolang",
       "title": "小船儿推开波浪",
@@ -156,6 +455,834 @@
       ],
       "structure": null,
       "path": "riddles/会意/孤身飘零今还在.md"
+    },
+    {
+      "id": "s5-051",
+      "title": "一口咬住尾巴不松",
+      "answer": "咬",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/一口咬住尾巴不松.md"
+    },
+    {
+      "id": "s5-053",
+      "title": "林中夕阳落山",
+      "answer": "杳",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/林中夕阳落山.md"
+    },
+    {
+      "id": "s5-054",
+      "title": "太阳升到树梢上",
+      "answer": "杲",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/太阳升到树梢上.md"
+    },
+    {
+      "id": "s5-055",
+      "title": "田里长出一棵幼苗",
+      "answer": "苗",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/田里长出一棵幼苗.md"
+    },
+    {
+      "id": "s5-056",
+      "title": "一人在树下乘凉",
+      "answer": "休",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/一人在树下乘凉.md"
+    },
+    {
+      "id": "s5-058",
+      "title": "双脚踏在土地上",
+      "answer": "步",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/双脚踏在土地上.md"
+    },
+    {
+      "id": "s5-059",
+      "title": "两个人背靠背站着",
+      "answer": "北",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/两个人背靠背站着.md"
+    },
+    {
+      "id": "s5-065",
+      "title": "一个口被四面围住",
+      "answer": "囚",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/一个口被四面围住.md"
+    },
+    {
+      "id": "s5-066",
+      "title": "眼睛流下三滴水",
+      "answer": "泪",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/眼睛流下三滴水.md"
+    },
+    {
+      "id": "s5-067",
+      "title": "心中只有一把刀",
+      "answer": "忍",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/心中只有一把刀.md"
+    },
+    {
+      "id": "s5-068",
+      "title": "心里明白了",
+      "answer": "悟",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/心里明白了.md"
+    },
+    {
+      "id": "s5-069",
+      "title": "用手把东西举过头顶",
+      "answer": "举",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/用手把东西举过头顶.md"
+    },
+    {
+      "id": "s5-071",
+      "title": "双手合十放在胸前",
+      "answer": "拜",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/双手合十放在胸前.md"
+    },
+    {
+      "id": "s5-072",
+      "title": "人躺在席子上睡觉",
+      "answer": "宿",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/人躺在席子上睡觉.md"
+    },
+    {
+      "id": "s5-074",
+      "title": "舌头尝到滋味",
+      "answer": "甜",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/舌头尝到滋味.md"
+    },
+    {
+      "id": "s5-075",
+      "title": "耳朵听到门外的声音",
+      "answer": "闻",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/耳朵听到门外的声音.md"
+    },
+    {
+      "id": "s5-076",
+      "title": "太阳被树林遮住",
+      "answer": "暗",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/太阳被树林遮住.md"
+    },
+    {
+      "id": "s5-077",
+      "title": "火在旁边烤着食物",
+      "answer": "烤",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/火在旁边烤着食物.md"
+    },
+    {
+      "id": "s5-078",
+      "title": "一个人牵着一头牛",
+      "answer": "牧",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/一个人牵着一头牛.md"
+    },
+    {
+      "id": "s5-079",
+      "title": "一只手按住一株苗",
+      "answer": "拔",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/一只手按住一株苗.md"
+    },
+    {
+      "id": "s5-128",
+      "title": "一只手伸向另一只手",
+      "answer": "友",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/一只手伸向另一只手.md"
+    },
+    {
+      "id": "s5-130",
+      "title": "树根深深扎进土里",
+      "answer": "根",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/树根深深扎进土里.md"
+    },
+    {
+      "id": "s5-131",
+      "title": "太阳照进房间",
+      "answer": "晒",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/太阳照进房间.md"
+    },
+    {
+      "id": "s5-132",
+      "title": "月亮挂在窗前",
+      "answer": "朗",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/月亮挂在窗前.md"
+    },
+    {
+      "id": "s5-133",
+      "title": "风吹过树梢",
+      "answer": "飘",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/风吹过树梢.md"
+    },
+    {
+      "id": "s5-134",
+      "title": "雨水滋润着土地",
+      "answer": "润",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/雨水滋润着土地.md"
+    },
+    {
+      "id": "s5-136",
+      "title": "夏天太阳当头照",
+      "answer": "夏",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/夏天太阳当头照.md"
+    },
+    {
+      "id": "s5-138",
+      "title": "冬天冰天雪地",
+      "answer": "冬",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/冬天冰天雪地.md"
+    },
+    {
+      "id": "s5-139",
+      "title": "太阳从东方升起",
+      "answer": "东",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/太阳从东方升起.md"
+    },
+    {
+      "id": "s5-140",
+      "title": "太阳落到西边",
+      "answer": "西",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/太阳落到西边.md"
+    },
+    {
+      "id": "s5-141",
+      "title": "十字路口通向四方",
+      "answer": "行",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/十字路口通向四方.md"
+    },
+    {
+      "id": "s5-142",
+      "title": "太阳升到头顶正中",
+      "answer": "午",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/太阳升到头顶正中.md"
+    },
+    {
+      "id": "s5-143",
+      "title": "一人在前面带路",
+      "answer": "导",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/一人在前面带路.md"
+    },
+    {
+      "id": "s5-144",
+      "title": "一把尺子量长短",
+      "answer": "量",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/一把尺子量长短.md"
+    },
+    {
+      "id": "s5-145",
+      "title": "一颗心放在正中间",
+      "answer": "忠",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/一颗心放在正中间.md"
+    },
+    {
+      "id": "s5-202",
+      "title": "太阳照在禾苗上",
+      "answer": "香",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/太阳照在禾苗上.md"
     },
     {
       "id": "simian-boutu-feng",
@@ -324,6 +1451,98 @@
       "path": "riddles/会意/有头无尾有眼无眉.md"
     },
     {
+      "id": "s5-057",
+      "title": "双手捧起一堆土",
+      "answer": "奉",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 3,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/双手捧起一堆土.md"
+    },
+    {
+      "id": "s5-063",
+      "title": "太阳晒着禾苗",
+      "answer": "香",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 3,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/太阳晒着禾苗.md"
+    },
+    {
+      "id": "s5-070",
+      "title": "一人站在井边往里看",
+      "answer": "窥",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 3,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/一人站在井边往里看.md"
+    },
+    {
+      "id": "s5-129",
+      "title": "两只手一起把东西递过去",
+      "answer": "受",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 3,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/两只手一起把东西递过去.md"
+    },
+    {
       "id": "shiwutian",
       "title": "十五天",
       "answer": "胖",
@@ -461,6 +1680,29 @@
       ],
       "structure": null,
       "path": "riddles/会意/思援弓缴而射之.md"
+    },
+    {
+      "id": "s5-060",
+      "title": "两个女子并排站",
+      "answer": "奻",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "会意",
+      "difficulty": 5,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "会意",
+        "会意"
+      ],
+      "structure": null,
+      "path": "riddles/会意/两个女子并排站.md"
     },
     {
       "id": "simazhao-zhixin",
@@ -665,6 +1907,535 @@
         "result": "众"
       },
       "path": "riddles/增损/人人都有雄心.md"
+    },
+    {
+      "id": "s5-081",
+      "title": "一字加一点变成大",
+      "answer": "太",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/一字加一点变成大.md"
+    },
+    {
+      "id": "s5-082",
+      "title": "大字头上加一横",
+      "answer": "天",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/大字头上加一横.md"
+    },
+    {
+      "id": "s5-085",
+      "title": "日字里面加一横",
+      "answer": "旦",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/日字里面加一横.md"
+    },
+    {
+      "id": "s5-087",
+      "title": "白字头上加一横",
+      "answer": "百",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/白字头上加一横.md"
+    },
+    {
+      "id": "s5-089",
+      "title": "也字加三点水",
+      "answer": "池",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/也字加三点水.md"
+    },
+    {
+      "id": "s5-091",
+      "title": "也字加单人旁",
+      "answer": "他",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/也字加单人旁.md"
+    },
+    {
+      "id": "s5-092",
+      "title": "青字加三点水",
+      "answer": "清",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/青字加三点水.md"
+    },
+    {
+      "id": "s5-093",
+      "title": "青字加日字旁",
+      "answer": "晴",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/青字加日字旁.md"
+    },
+    {
+      "id": "s5-095",
+      "title": "青字加言字旁",
+      "answer": "请",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/青字加言字旁.md"
+    },
+    {
+      "id": "s5-096",
+      "title": "青字加竖心旁",
+      "answer": "情",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/青字加竖心旁.md"
+    },
+    {
+      "id": "s5-097",
+      "title": "包字加三点水",
+      "answer": "泡",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/包字加三点水.md"
+    },
+    {
+      "id": "s5-098",
+      "title": "包字加食字旁",
+      "answer": "饱",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/包字加食字旁.md"
+    },
+    {
+      "id": "s5-099",
+      "title": "包字加足字旁",
+      "answer": "跑",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/包字加足字旁.md"
+    },
+    {
+      "id": "s5-100",
+      "title": "包字加提手旁",
+      "answer": "抱",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/包字加提手旁.md"
+    },
+    {
+      "id": "s5-101",
+      "title": "丁字加火字旁",
+      "answer": "灯",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/丁字加火字旁.md"
+    },
+    {
+      "id": "s5-103",
+      "title": "丁字加金字旁",
+      "answer": "钉",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/丁字加金字旁.md"
+    },
+    {
+      "id": "s5-106",
+      "title": "主字加单人旁",
+      "answer": "住",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/主字加单人旁.md"
+    },
+    {
+      "id": "s5-109",
+      "title": "乔字加木字旁",
+      "answer": "桥",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/乔字加木字旁.md"
+    },
+    {
+      "id": "s5-112",
+      "title": "寺字加日字旁",
+      "answer": "时",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/寺字加日字旁.md"
+    },
+    {
+      "id": "s5-114",
+      "title": "寺字加言字旁",
+      "answer": "诗",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/寺字加言字旁.md"
+    },
+    {
+      "id": "s5-119",
+      "title": "每字加三点水",
+      "answer": "海",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/每字加三点水.md"
+    },
+    {
+      "id": "s5-122",
+      "title": "相字下面加心字底",
+      "answer": "想",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/相字下面加心字底.md"
+    },
+    {
+      "id": "s5-195",
+      "title": "田上长草",
+      "answer": "苗",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增损",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增损"
+      ],
+      "structure": null,
+      "path": "riddles/增损/田上长草.md"
     },
     {
       "id": "sanxing-cuoluo-ying-tianya",
@@ -1255,6 +3026,512 @@
         "result": "火"
       },
       "path": "riddles/增损/两点中间一个人.md"
+    },
+    {
+      "id": "s5-083",
+      "title": "木字中间加一横",
+      "answer": "未",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/木字中间加一横.md"
+    },
+    {
+      "id": "s5-084",
+      "title": "木字上头长一横",
+      "answer": "末",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/木字上头长一横.md"
+    },
+    {
+      "id": "s5-086",
+      "title": "目字少一横",
+      "answer": "日",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "减笔",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "减笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/目字少一横.md"
+    },
+    {
+      "id": "s5-088",
+      "title": "白字旁边加三点水",
+      "answer": "泊",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/白字旁边加三点水.md"
+    },
+    {
+      "id": "s5-090",
+      "title": "也字加马字旁",
+      "answer": "驰",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/也字加马字旁.md"
+    },
+    {
+      "id": "s5-094",
+      "title": "青字加目字旁",
+      "answer": "睛",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/青字加目字旁.md"
+    },
+    {
+      "id": "s5-102",
+      "title": "丁字加目字旁",
+      "answer": "盯",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/丁字加目字旁.md"
+    },
+    {
+      "id": "s5-104",
+      "title": "丁字加言字旁",
+      "answer": "订",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/丁字加言字旁.md"
+    },
+    {
+      "id": "s5-105",
+      "title": "主字加三点水",
+      "answer": "注",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/主字加三点水.md"
+    },
+    {
+      "id": "s5-107",
+      "title": "主字加木字旁",
+      "answer": "柱",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/主字加木字旁.md"
+    },
+    {
+      "id": "s5-110",
+      "title": "乔字加马字旁",
+      "answer": "骄",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/乔字加马字旁.md"
+    },
+    {
+      "id": "s5-111",
+      "title": "乔字加女字旁",
+      "answer": "娇",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/乔字加女字旁.md"
+    },
+    {
+      "id": "s5-113",
+      "title": "寺字加单人旁",
+      "answer": "侍",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/寺字加单人旁.md"
+    },
+    {
+      "id": "s5-115",
+      "title": "采字右边加三撇",
+      "answer": "彩",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/采字右边加三撇.md"
+    },
+    {
+      "id": "s5-116",
+      "title": "皮字加三点水",
+      "answer": "波",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/皮字加三点水.md"
+    },
+    {
+      "id": "s5-117",
+      "title": "皮字加土字旁",
+      "answer": "坡",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/皮字加土字旁.md"
+    },
+    {
+      "id": "s5-118",
+      "title": "皮字加病字头",
+      "answer": "疲",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/皮字加病字头.md"
+    },
+    {
+      "id": "s5-120",
+      "title": "每字加木字旁",
+      "answer": "梅",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/每字加木字旁.md"
+    },
+    {
+      "id": "s5-121",
+      "title": "每字加人字旁",
+      "answer": "侮",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/每字加人字旁.md"
+    },
+    {
+      "id": "s5-123",
+      "title": "象字旁边加单人旁",
+      "answer": "像",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/象字旁边加单人旁.md"
+    },
+    {
+      "id": "s5-124",
+      "title": "木字底下添一短横",
+      "answer": "本",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/木字底下添一短横.md"
+    },
+    {
+      "id": "s5-125",
+      "title": "言字旁边站着一个成字",
+      "answer": "诚",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/言字旁边站着一个成字.md"
     },
     {
       "id": "shiba-kou",
@@ -2032,6 +4309,29 @@
       "path": "riddles/增损/落日在帘钩.md"
     },
     {
+      "id": "s5-108",
+      "title": "主字加火字旁",
+      "answer": "炷",
+      "answer_len": 1,
+      "type": "增损",
+      "subtype": "增笔",
+      "difficulty": 3,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "增损",
+        "增笔"
+      ],
+      "structure": null,
+      "path": "riddles/增损/主字加火字旁.md"
+    },
+    {
       "id": "shuidiao-getou",
       "title": "水调歌头",
       "answer": "河",
@@ -2194,6 +4494,811 @@
       "path": "riddles/拆字/日复一日.md"
     },
     {
+      "id": "s5-002",
+      "title": "一人站在山旁边",
+      "answer": "仙",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/一人站在山旁边.md"
+    },
+    {
+      "id": "s5-004",
+      "title": "日月并肩放光明",
+      "answer": "明",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/日月并肩放光明.md"
+    },
+    {
+      "id": "s5-007",
+      "title": "火字旁边添一个丁",
+      "answer": "灯",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/火字旁边添一个丁.md"
+    },
+    {
+      "id": "s5-014",
+      "title": "木字旁边站着一个木字",
+      "answer": "林",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/木字旁边站着一个木字.md"
+    },
+    {
+      "id": "s5-017",
+      "title": "太阳和月亮走到一起",
+      "answer": "明",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/太阳和月亮走到一起.md"
+    },
+    {
+      "id": "s5-022",
+      "title": "山字压在一个山字上",
+      "answer": "出",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/山字压在一个山字上.md"
+    },
+    {
+      "id": "s5-028",
+      "title": "草字头下面有个早字",
+      "answer": "草",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/草字头下面有个早字.md"
+    },
+    {
+      "id": "s5-040",
+      "title": "八字下面挂着一把刀",
+      "answer": "分",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/八字下面挂着一把刀.md"
+    },
+    {
+      "id": "s5-147",
+      "title": "一人站在云彩上",
+      "answer": "会",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/一人站在云彩上.md"
+    },
+    {
+      "id": "s5-148",
+      "title": "大口里面套着小口",
+      "answer": "回",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/大口里面套着小口.md"
+    },
+    {
+      "id": "s5-149",
+      "title": "上下两张口叠在一起",
+      "answer": "吕",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/上下两张口叠在一起.md"
+    },
+    {
+      "id": "s5-150",
+      "title": "三张嘴叠成品字形",
+      "answer": "品",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/三张嘴叠成品字形.md"
+    },
+    {
+      "id": "s5-154",
+      "title": "田字下面托着一颗心",
+      "answer": "思",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/田字下面托着一颗心.md"
+    },
+    {
+      "id": "s5-155",
+      "title": "禾字旁边站着一个口",
+      "answer": "和",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/禾字旁边站着一个口.md"
+    },
+    {
+      "id": "s5-159",
+      "title": "可字旁边流来三点水",
+      "answer": "河",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/可字旁边流来三点水.md"
+    },
+    {
+      "id": "s5-161",
+      "title": "木字旁边放着一台几",
+      "answer": "机",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/木字旁边放着一台几.md"
+    },
+    {
+      "id": "s5-165",
+      "title": "口字旁边站着一个乞",
+      "answer": "吃",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/口字旁边站着一个乞.md"
+    },
+    {
+      "id": "s5-166",
+      "title": "女字旁边张开一张口",
+      "answer": "如",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/女字旁边张开一张口.md"
+    },
+    {
+      "id": "s5-167",
+      "title": "女字旁边站着一个且",
+      "answer": "姐",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/女字旁边站着一个且.md"
+    },
+    {
+      "id": "s5-168",
+      "title": "女字旁边牵来一匹马",
+      "answer": "妈",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/女字旁边牵来一匹马.md"
+    },
+    {
+      "id": "s5-171",
+      "title": "单人旁旁边立着一扇门",
+      "answer": "们",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/单人旁旁边立着一扇门.md"
+    },
+    {
+      "id": "s5-173",
+      "title": "双耳旁旁边挂着一轮日",
+      "answer": "阳",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/双耳旁旁边挂着一轮日.md"
+    },
+    {
+      "id": "s5-174",
+      "title": "三点水旁边站着一只羊",
+      "answer": "洋",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/三点水旁边站着一只羊.md"
+    },
+    {
+      "id": "s5-175",
+      "title": "三点水旁边先洗洗手",
+      "answer": "洗",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/三点水旁边先洗洗手.md"
+    },
+    {
+      "id": "s5-176",
+      "title": "提手旁旁边加一个丁",
+      "answer": "打",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/提手旁旁边加一个丁.md"
+    },
+    {
+      "id": "s5-177",
+      "title": "提手旁旁边加一个巴",
+      "answer": "把",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/提手旁旁边加一个巴.md"
+    },
+    {
+      "id": "s5-178",
+      "title": "车字旁边加一个专",
+      "answer": "转",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/车字旁边加一个专.md"
+    },
+    {
+      "id": "s5-183",
+      "title": "食字旁旁边加一个我",
+      "answer": "饿",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/食字旁旁边加一个我.md"
+    },
+    {
+      "id": "s5-186",
+      "title": "走之底托着一个寸",
+      "answer": "过",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/走之底托着一个寸.md"
+    },
+    {
+      "id": "s5-187",
+      "title": "走之底托着一个元",
+      "answer": "远",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/走之底托着一个元.md"
+    },
+    {
+      "id": "s5-188",
+      "title": "走之底里面绕着一朵云",
+      "answer": "运",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/走之底里面绕着一朵云.md"
+    },
+    {
+      "id": "s5-197",
+      "title": "门里有个口",
+      "answer": "问",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆字",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆字"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/门里有个口.md"
+    },
+    {
+      "id": "s5-198",
+      "title": "山上有座山",
+      "answer": "出",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆字",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆字"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/山上有座山.md"
+    },
+    {
+      "id": "s5-199",
+      "title": "日落西边",
+      "answer": "晒",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆字",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆字"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/日落西边.md"
+    },
+    {
+      "id": "s5-200",
+      "title": "牛尾巴下有张口",
+      "answer": "告",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆字",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆字"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/牛尾巴下有张口.md"
+    },
+    {
       "id": "shangshan-haishui",
       "title": "山上还有水",
       "answer": "汕",
@@ -2345,6 +5450,1340 @@
         "result": "茶"
       },
       "path": "riddles/拆字/人在草木中.md"
+    },
+    {
+      "id": "s5-001",
+      "title": "高个儿大口套小口",
+      "answer": "高",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/高个儿大口套小口.md"
+    },
+    {
+      "id": "s5-003",
+      "title": "女子并肩站在一起",
+      "answer": "好",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/女子并肩站在一起.md"
+    },
+    {
+      "id": "s5-005",
+      "title": "田字上面长出一棵草",
+      "answer": "苗",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/田字上面长出一棵草.md"
+    },
+    {
+      "id": "s5-006",
+      "title": "水边工人在劳作",
+      "answer": "江",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/水边工人在劳作.md"
+    },
+    {
+      "id": "s5-008",
+      "title": "言字旁站在寺旁边",
+      "answer": "诗",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/言字旁站在寺旁边.md"
+    },
+    {
+      "id": "s5-009",
+      "title": "心字底下卧着一把刀",
+      "answer": "忍",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/心字底下卧着一把刀.md"
+    },
+    {
+      "id": "s5-010",
+      "title": "门里站着一个口字",
+      "answer": "问",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/门里站着一个口字.md"
+    },
+    {
+      "id": "s5-011",
+      "title": "门外进来一个人",
+      "answer": "闪",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/门外进来一个人.md"
+    },
+    {
+      "id": "s5-012",
+      "title": "大口吞下一颗太阳",
+      "answer": "因",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/大口吞下一颗太阳.md"
+    },
+    {
+      "id": "s5-013",
+      "title": "人靠树木歇歇脚",
+      "answer": "休",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/人靠树木歇歇脚.md"
+    },
+    {
+      "id": "s5-015",
+      "title": "三棵树聚在一处",
+      "answer": "森",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/三棵树聚在一处.md"
+    },
+    {
+      "id": "s5-016",
+      "title": "两个太阳一起晒",
+      "answer": "昌",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/两个太阳一起晒.md"
+    },
+    {
+      "id": "s5-018",
+      "title": "女字戴上一顶宝盖头",
+      "answer": "安",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/女字戴上一顶宝盖头.md"
+    },
+    {
+      "id": "s5-019",
+      "title": "宝盖头下面藏着一个玉",
+      "answer": "宝",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/宝盖头下面藏着一个玉.md"
+    },
+    {
+      "id": "s5-020",
+      "title": "雨点落在田地上",
+      "answer": "雷",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/雨点落在田地上.md"
+    },
+    {
+      "id": "s5-021",
+      "title": "雪字下面藏着一双雨靴",
+      "answer": "雪",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/雪字下面藏着一双雨靴.md"
+    },
+    {
+      "id": "s5-023",
+      "title": "禾字旁边有一个火字",
+      "answer": "秋",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/禾字旁边有一个火字.md"
+    },
+    {
+      "id": "s5-024",
+      "title": "禾苗旁边立着一个中字",
+      "answer": "种",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/禾苗旁边立着一个中字.md"
+    },
+    {
+      "id": "s5-027",
+      "title": "竹字头压在一个寺字上",
+      "answer": "等",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/竹字头压在一个寺字上.md"
+    },
+    {
+      "id": "s5-029",
+      "title": "草字头下面站着一个化字",
+      "answer": "花",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/草字头下面站着一个化字.md"
+    },
+    {
+      "id": "s5-030",
+      "title": "草字头下面藏着一颗心",
+      "answer": "芯",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/草字头下面藏着一颗心.md"
+    },
+    {
+      "id": "s5-032",
+      "title": "三点水旁放着一个青字",
+      "answer": "清",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/三点水旁放着一个青字.md"
+    },
+    {
+      "id": "s5-033",
+      "title": "金字旁边站着一个同字",
+      "answer": "铜",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/金字旁边站着一个同字.md"
+    },
+    {
+      "id": "s5-034",
+      "title": "金字上面压着一个中字",
+      "answer": "钟",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/金字上面压着一个中字.md"
+    },
+    {
+      "id": "s5-035",
+      "title": "木字旁边挂着一块白布",
+      "answer": "柏",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/木字旁边挂着一块白布.md"
+    },
+    {
+      "id": "s5-036",
+      "title": "木字旁边立着一个乔字",
+      "answer": "桥",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/木字旁边立着一个乔字.md"
+    },
+    {
+      "id": "s5-037",
+      "title": "木字旁边放着一个才字",
+      "answer": "材",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/木字旁边放着一个才字.md"
+    },
+    {
+      "id": "s5-038",
+      "title": "木字上面加一个目字",
+      "answer": "相",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/木字上面加一个目字.md"
+    },
+    {
+      "id": "s5-039",
+      "title": "目字旁边挂着一滴水",
+      "answer": "泪",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/目字旁边挂着一滴水.md"
+    },
+    {
+      "id": "s5-041",
+      "title": "刀字旁边立着一个口字",
+      "answer": "召",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/刀字旁边立着一个口字.md"
+    },
+    {
+      "id": "s5-042",
+      "title": "口字里面关着一个人",
+      "answer": "囚",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/口字里面关着一个人.md"
+    },
+    {
+      "id": "s5-043",
+      "title": "口字外面站着一只手",
+      "answer": "扣",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/口字外面站着一只手.md"
+    },
+    {
+      "id": "s5-044",
+      "title": "口字上面加了土字",
+      "answer": "吐",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/口字上面加了土字.md"
+    },
+    {
+      "id": "s5-045",
+      "title": "言字旁边站着一个午字",
+      "answer": "许",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/言字旁边站着一个午字.md"
+    },
+    {
+      "id": "s5-046",
+      "title": "言字旁边加一个五字",
+      "answer": "语",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/言字旁边加一个五字.md"
+    },
+    {
+      "id": "s5-047",
+      "title": "贝字上面站着一个今字",
+      "answer": "贪",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/贝字上面站着一个今字.md"
+    },
+    {
+      "id": "s5-048",
+      "title": "贝字旁边立着一个占字",
+      "answer": "贴",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/贝字旁边立着一个占字.md"
+    },
+    {
+      "id": "s5-049",
+      "title": "走之底托着一个云字",
+      "answer": "运",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/走之底托着一个云字.md"
+    },
+    {
+      "id": "s5-050",
+      "title": "走之底托着一个井字",
+      "answer": "进",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/走之底托着一个井字.md"
+    },
+    {
+      "id": "s5-151",
+      "title": "门里藏着一匹马",
+      "answer": "闯",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/门里藏着一匹马.md"
+    },
+    {
+      "id": "s5-152",
+      "title": "门里透进一束日光",
+      "answer": "间",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/门里透进一束日光.md"
+    },
+    {
+      "id": "s5-153",
+      "title": "宝盖头下面养着一头豕",
+      "answer": "家",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/宝盖头下面养着一头豕.md"
+    },
+    {
+      "id": "s5-156",
+      "title": "口字旁边站着一只鸟",
+      "answer": "鸣",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/口字旁边站着一只鸟.md"
+    },
+    {
+      "id": "s5-157",
+      "title": "古字旁边挂着一轮月",
+      "answer": "胡",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/古字旁边挂着一轮月.md"
+    },
+    {
+      "id": "s5-158",
+      "title": "三点水旁去掉一个去字",
+      "answer": "法",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/三点水旁去掉一个去字.md"
+    },
+    {
+      "id": "s5-160",
+      "title": "山字旁边站着一个令",
+      "answer": "岭",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/山字旁边站着一个令.md"
+    },
+    {
+      "id": "s5-162",
+      "title": "木字旁边结着仙桃",
+      "answer": "桃",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/木字旁边结着仙桃.md"
+    },
+    {
+      "id": "s5-163",
+      "title": "火字旁边添上一把尧",
+      "answer": "烧",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/火字旁边添上一把尧.md"
+    },
+    {
+      "id": "s5-164",
+      "title": "火字旁边放着一把少",
+      "answer": "炒",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/火字旁边放着一把少.md"
+    },
+    {
+      "id": "s5-169",
+      "title": "言字旁边挂着一颗果",
+      "answer": "课",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/言字旁边挂着一颗果.md"
+    },
+    {
+      "id": "s5-170",
+      "title": "言字旁边站着一个射",
+      "answer": "谢",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/言字旁边站着一个射.md"
+    },
+    {
+      "id": "s5-172",
+      "title": "单人旁旁边站着一个十",
+      "answer": "什",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/单人旁旁边站着一个十.md"
+    },
+    {
+      "id": "s5-179",
+      "title": "马字旁边加一个奇",
+      "answer": "骑",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/马字旁边加一个奇.md"
+    },
+    {
+      "id": "s5-180",
+      "title": "虫字旁边加一个工",
+      "answer": "虹",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/虫字旁边加一个工.md"
+    },
+    {
+      "id": "s5-181",
+      "title": "虫字旁边加一个胡",
+      "answer": "蝴",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/虫字旁边加一个胡.md"
+    },
+    {
+      "id": "s5-182",
+      "title": "革字旁边加一个圭",
+      "answer": "鞋",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/革字旁边加一个圭.md"
+    },
+    {
+      "id": "s5-184",
+      "title": "食字旁旁边加一个官",
+      "answer": "馆",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/食字旁旁边加一个官.md"
+    },
+    {
+      "id": "s5-185",
+      "title": "衣字旁旁边加一把刀",
+      "answer": "初",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/衣字旁旁边加一把刀.md"
     },
     {
       "id": "shikou-xinsi",
@@ -2613,6 +7052,75 @@
       "path": "riddles/拆字/千里相逢.md"
     },
     {
+      "id": "s5-025",
+      "title": "米字分成左右两边",
+      "answer": "粥",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 3,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/米字分成左右两边.md"
+    },
+    {
+      "id": "s5-026",
+      "title": "竹字头下面立着一个马",
+      "answer": "笃",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 3,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/竹字头下面立着一个马.md"
+    },
+    {
+      "id": "s5-031",
+      "title": "三点水旁边立着一块石头",
+      "answer": "泵",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "拆合",
+      "difficulty": 3,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "拆字",
+        "拆合"
+      ],
+      "structure": null,
+      "path": "riddles/拆字/三点水旁边立着一块石头.md"
+    },
+    {
       "id": "yikou-yao-niuban",
       "title": "一口咬掉牛半截",
       "answer": "告",
@@ -2680,6 +7188,75 @@
       ],
       "structure": null,
       "path": "riddles/数字/八十八.md"
+    },
+    {
+      "id": "s5-191",
+      "title": "一横加十再加一横",
+      "answer": "王",
+      "answer_len": 1,
+      "type": "数字",
+      "subtype": "数字",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "数字",
+        "数字"
+      ],
+      "structure": null,
+      "path": "riddles/数字/一横加十再加一横.md"
+    },
+    {
+      "id": "s5-192",
+      "title": "一百去掉一横",
+      "answer": "白",
+      "answer_len": 1,
+      "type": "数字",
+      "subtype": "数字",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "数字",
+        "数字"
+      ],
+      "structure": null,
+      "path": "riddles/数字/一百去掉一横.md"
+    },
+    {
+      "id": "s5-194",
+      "title": "二十四小时",
+      "answer": "日",
+      "answer_len": 1,
+      "type": "数字",
+      "subtype": "数字",
+      "difficulty": 1,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "数字",
+        "数字"
+      ],
+      "structure": null,
+      "path": "riddles/数字/二十四小时.md"
     },
     {
       "id": "sansan-ri",
@@ -2773,6 +7350,75 @@
       ],
       "structure": null,
       "path": "riddles/数字/七十二小时.md"
+    },
+    {
+      "id": "s5-189",
+      "title": "十个哥哥站一起",
+      "answer": "克",
+      "answer_len": 1,
+      "type": "数字",
+      "subtype": "数字",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "数字",
+        "数字"
+      ],
+      "structure": null,
+      "path": "riddles/数字/十个哥哥站一起.md"
+    },
+    {
+      "id": "s5-190",
+      "title": "九个太阳挂天边",
+      "answer": "旭",
+      "answer_len": 1,
+      "type": "数字",
+      "subtype": "数字",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "数字",
+        "数字"
+      ],
+      "structure": null,
+      "path": "riddles/数字/九个太阳挂天边.md"
+    },
+    {
+      "id": "s5-193",
+      "title": "四十八小时",
+      "answer": "昌",
+      "answer_len": 1,
+      "type": "数字",
+      "subtype": "数字",
+      "difficulty": 2,
+      "author": "丢词大作战",
+      "era": "当代",
+      "source": "S4",
+      "license": "cc-by-4.0",
+      "copyright": {
+        "text": "cc-by-4.0",
+        "annotations": "cc-by-4.0"
+      },
+      "tags": [
+        "数字",
+        "数字"
+      ],
+      "structure": null,
+      "path": "riddles/数字/四十八小时.md"
     },
     {
       "id": "yibian-yiban",

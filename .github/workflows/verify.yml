@@ -23,15 +23,18 @@ jobs:
           python3 tools/build.py --selftest
           python3 tools/gen-index.py --selftest
           python3 tools/build-site.py --selftest
+          python3 tools/lamps.py --selftest
           node tools/check-legal.mjs --selftest
 
       - name: 离线检查
         run: |
           python3 tools/validate.py
           python3 tools/build.py
+          python3 tools/lamps.py --check
 
       - name: 派生产物重算与审计
         run: |
+          python3 tools/lamps.py
           python3 tools/gen-index.py
           node tools/check-legal.mjs
 
