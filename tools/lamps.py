@@ -180,9 +180,9 @@ def build():
     for it in items:
         d = OUT / it['category']
         d.mkdir(parents=True, exist_ok=True)
-        (d / file_name(it)).write_text(md_text(it), encoding='utf-8')
-    DATA.write_text(payload(items), encoding='utf-8')
-    SUMS.write_text(sums(items), encoding='utf-8')
+        (d / file_name(it)).write_text(md_text(it), encoding='utf-8', newline='\n')
+    DATA.write_text(payload(items), encoding='utf-8', newline='\n')
+    SUMS.write_text(sums(items), encoding='utf-8', newline='\n')
     print('[lamps] %d 条 → %s + %s' % (len(items), OUT.relative_to(ROOT), DATA.relative_to(ROOT)))
 
 

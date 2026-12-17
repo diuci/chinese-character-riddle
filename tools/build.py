@@ -78,7 +78,7 @@ def build(riddles_dir, out_dir):
     json_text = json.dumps(payload, ensure_ascii=False, indent=2) + '\n'
 
     out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / 'riddles.json').write_text(json_text, encoding='utf-8')
+    (out_dir / 'riddles.json').write_text(json_text, encoding='utf-8', newline='\n')
 
     # checksums：每个源 md 的 sha256（相对路径 → 哈希），供消费端校验未被篡改
     sums = {}
@@ -86,9 +86,13 @@ def build(riddles_dir, out_dir):
         if p.name == '索引.md':
             continue
         rel = p.relative_to(riddles_dir).as_posix()
-        sums[rel] = hashlib.sha256(p.read_bytes()).hexdigest()
+        # 文本跨平台规范化：先把 CRLF 统一为 LF 再哈希，避免 Windows/Linux 检出换行差异
+        raw = p.read_bytes()
+        if b'\x00' not in raw:
+            raw = raw.replace(b'\r\n', b'\n')
+        sums[rel] = hashlib.sha256(raw).hexdigest()
     sums_text = json.dumps(sums, ensure_ascii=False, indent=2, sort_keys=True) + '\n'
-    (out_dir / 'checksums.json').write_text(sums_text, encoding='utf-8')
+    (out_dir / 'checksums.json').write_text(sums_text, encoding='utf-8', newline='\n')
     return payload
 
 

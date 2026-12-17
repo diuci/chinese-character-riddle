@@ -80,7 +80,7 @@ def render(riddles):
 def build_index(data_json, out_md):
     payload = json.loads(Path(data_json).read_text(encoding='utf-8'))
     text = render(payload.get('riddles', []))
-    out_md.write_text(text, encoding='utf-8')
+    out_md.write_text(text, encoding='utf-8', newline='\n')
     return text
 
 
@@ -116,7 +116,7 @@ def selftest():
              'license': 'public-domain', 'copyright': {'text': 'public-domain', 'annotations': 'cc-by-4.0'},
              'tags': ['会意'], 'path': 'riddles/会意/B.md'},
         ]}
-        data.write_text(json.dumps(payload, ensure_ascii=False), encoding='utf-8')
+        data.write_text(json.dumps(payload, ensure_ascii=False), encoding='utf-8', newline='\n')
         out = tdr / '索引.md'
         text = build_index(data, out)
         failures = []
