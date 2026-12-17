@@ -7,9 +7,9 @@ const base = process.env.SITE_BASE || '/chinese-character-riddle/'
 export default defineConfig({
   base,
   lang: 'zh-CN',
-  title: '字谜开源库',
-  titleTemplate: ':title | 字谜开源库',
-  description: '全网质量最高、收录最完整的开源字谜库。古典公版，注释解析 CC BY 4.0，按谜种/难度/标签分门别类。',
+  title: '字谜库',
+  titleTemplate: ':title | 字谜库',
+  description: '按谜种、难度与标签整理的 500 篇字谜 + 100 条原创灯谜。古典公版原文，自撰注释解析 CC BY 4.0，逐篇标注来源与许可。',
 
   themeConfig: {
     nav: [
@@ -44,7 +44,7 @@ export default defineConfig({
     ],
 
     footer: {
-      message: '古典谜面/谜底/解析属公有领域；我方原创当代谜、注释、解析与选篇编排 © 丢词大作战，采用 CC BY 4.0。',
+      message: '古典谜面/谜底/古籍解析属公有领域（97 篇）；我方原创当代谜、灯谜、注释、解析与编排（403 字谜 + 100 灯谜）采用 CC BY 4.0。',
       copyright: '内容来源与授权说明见「数据来源」。',
     },
 

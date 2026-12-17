@@ -21,9 +21,9 @@
 
 ## 质量门槛
 
-收录判据见 [quality](/sources)（八条）。任何一条不满足，`tools/validate.py` 构建失败。
+收录判据见内容仓 `docs/quality.md`（八条）。任何一条不满足，`tools/validate.py` 构建失败。
 宁缺毋滥——空目录比低质篇目更诚实。
 
 ## 变更流程
 
-改内容后重算派生产物，全绿再提交。见 [change-process](/sources)。
+改内容后重算派生产物，全绿再提交。流程见内容仓 `docs/change-process.md`。

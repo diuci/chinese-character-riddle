@@ -13,7 +13,7 @@
    ```
 3. **全量校验**：
    ```bash
-   python tools/validate.py       # 十项全绿
+   python tools/validate.py       # 十一项全绿
    node tools/check-legal.mjs     # 法律护栏
    ```
 4. **提交**：把改动的源文件与重算后的产物**一起**提交。CI「可复现闸门」会重跑链条，
