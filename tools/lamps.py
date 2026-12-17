@@ -128,9 +128,13 @@ L = [
 ]
 
 
+from lamp_extra import EXTRA
+L = L + EXTRA
+
+
 def load_items():
-    if len(L) != 100:
-        die('需正好 100 条灯谜，当前 %d' % len(L))
+    if len(L) != 300:
+        die('需正好 300 条灯谜，当前 %d' % len(L))
     cats = {}
     items, seen = [], set()
     for i, (cat, title, ans, diff, expl) in enumerate(L, 1):
@@ -206,15 +210,15 @@ def check():
         for p in probs[:12]:
             print('[lamps] CHECK FAIL: ' + p)
         die('灯谜校验失败 %d 处' % len(probs))
-    print('[lamps] --check 通过：100 条，谜面/谜底/解析齐备，产物一致')
+    print('[lamps] --check 通过：300 条，谜面/谜底/解析齐备，产物一致')
 
 
 def selftest():
-    ok = [len(L) == 100, len({x[1] for x in L}) == 100,
+    ok = [len(L) == 300, len({x[1] for x in L}) == 300,
           all(len(x) == 5 and x[1] and x[2] and x[4] for x in L)]
     if not all(ok):
         die('selftest 失败: %r' % ok)
-    print('[lamps] selftest 通过：100 条配额、唯一性及解析非空都试到了')
+    print('[lamps] selftest 通过：300 条配额、唯一性及解析非空都试到了')
     return 0
 
 
